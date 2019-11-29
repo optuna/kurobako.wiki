@@ -9,3 +9,4 @@ Contents:
 - [[Advanced usage]]
   - [[Optimize the hyperparameters of a solver]]
   - [[Parallel distributed benchmarking]]
+  - [[Constrainted problems]]
