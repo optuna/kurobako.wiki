@@ -1,9 +1,10 @@
 Welcome to the kurobako wiki!
 
 Contents:
-- [Terminology]
-- [Basic usage]
-- [How to benchmark your solver]
-- [How to add new benchmark problem]
-- [Advanced usage]
-  - [Optimize the hyperparameters of a solver]
+- [[Overview]]
+- [[Terminology]]
+- [[Basic usage]]
+- [[How to benchmark your solver]]
+- [[How to add new benchmark problem]]
+- [[Advanced usage]]
+  - [[Optimize the hyperparameters of a solver]]
