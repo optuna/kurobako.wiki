@@ -8,3 +8,4 @@ Contents:
 - [[How to add new benchmark problem]]
 - [[Advanced usage]]
   - [[Optimize the hyperparameters of a solver]]
+  - [[Parallelize distributed benchmarking]]
