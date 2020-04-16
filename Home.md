@@ -4,6 +4,8 @@ Contents:
 - [[Overview]]
 - [[Terminology]]
 - [[Basic usage]]
+- Built-in benchmark problems
+  - [[NASBench]]
 - [[How to benchmark your solver]]
 - [[How to add a new benchmark problem]]
 - [[Advanced usage]]
