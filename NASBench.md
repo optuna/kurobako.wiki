@@ -19,3 +19,14 @@ You can specify the dataset file as follows:
 // Create a NASBench problem recipe.
 $ kurobako problem nasbench nasbench_full.bin
 ```
+
+Use NASBench as a two-objective problem
+=======================================
+
+As a default, NASBench problem behaves as a single-objective problem to optimize the validation accuracy.
+However, you can make it a two-objective problem by specifying `--metrics` option as follows:
+```console
+// The objective is to optimize both the validation accuracy (maximize) and the number of model parameters (minimize).
+$ kurobako problem nasbench nasbench_full.bin --metrics params accuracy
+{"nasbench":{"dataset":"nasbench_full.bin","encoding":"A","metrics":["PARAMS","ACCURACY"]}}
+```  
